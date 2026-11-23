@@ -42,9 +42,13 @@ const quicksand = Quicksand({
 });
 
 export const metadata: Metadata = {
-  title: "GlitterNGeek",
+  title: "GlitterNGeek | Digital Solutions & Web Development",
   description:
-    "Beginner-friendly AI and web learning that helps tech feel clear, useful, and human.",
+    "GlitterNGeek helps small businesses with web development, digital solutions, AI automation, and practical technology support.",
+  metadataBase: new URL("https://glitterngeek.com"),
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: [
       { url: "/icons/icon-16x16.png", sizes: "16x16", type: "image/png" },
